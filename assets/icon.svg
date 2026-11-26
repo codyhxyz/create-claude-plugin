@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- create-claude-plugin: a plug carrying a publish arrow (build a plugin, ship it). -->
+  <rect width="128" height="128" rx="28" fill="#f3ece2"/>
+  <g fill="none" stroke="#ad6130" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 18V34M78 18V34"/>
+    <path d="M32 34H96V62A32 32 0 0 1 32 62Z"/>
+    <path d="M64 94V110"/>
+    <path d="M64 76V46M53 57L64 46L75 57"/>
+  </g>
+</svg>

@@ -8,6 +8,7 @@ export default {
   taglineLine2: "in one session.",
   subtitle: "Scaffold, validate, push, and submit to the official marketplace — without leaving Claude Code.",
   footer: "github.com/codyhxyz/create-claude-plugin",
+  icon: "../assets/icon.svg",
   theme: "light",
-  accent: "#5B7CFA",
+  accent: "#ad6130",
 };

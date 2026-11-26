@@ -21,6 +21,9 @@
   <!-- Motion layers for the video loop: invisible at phase 0, so og.png is unchanged. -->
   <rect x="0" y="{{shimmerY}}" width="12" height="160" fill="url(#shimmer)" opacity="{{shimmerOpacity}}"/>
 
+  <!-- Optional project icon (config.icon), top right; empty when unset. -->
+  {{{icon}}}
+
   <text x="80" y="148" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="1.5" fill="{{accent}}">{{label}}</text>
 
   <text x="80" y="260" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="76" font-weight="700" fill="{{fg}}">{{taglineLine1}}</text>

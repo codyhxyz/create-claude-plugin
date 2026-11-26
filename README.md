@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt=""></p>
+
 # create-claude-plugin
 
 <p align="center">

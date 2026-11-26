@@ -1,7 +1,7 @@
 {
   "name": "create-claude-plugin",
   "description": "End-to-end skill for creating a Claude Code plugin: scaffold, build, test, host, and submit to the official Anthropic marketplace.",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "author": {
     "name": "Cody Hergenroeder",
     "email": "chergenroeder135@gmail.com"
@@ -9,6 +9,7 @@
   "homepage": "https://github.com/codyhxyz/create-claude-plugin",
   "repository": "https://github.com/codyhxyz/create-claude-plugin",
   "license": "AGPL-3.0-only",
+  "icon": "./assets/icon.svg",
   "keywords": [
     "claude-code",
     "plugin",

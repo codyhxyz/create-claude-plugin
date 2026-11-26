@@ -14,7 +14,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, statSync } from "node:fs";
 import { spawn } from "node:child_process";
 import { once } from "node:events";
-import { resolve, dirname, join } from "node:path";
+import { resolve, dirname, join, extname } from "node:path";
 import { pathToFileURL, fileURLToPath } from "node:url";
 
 const scriptDir = dirname(fileURLToPath(import.meta.url));
@@ -103,6 +103,22 @@ const subtitleLines = wrapSubtitle(config.subtitle ?? "");
 vars.subtitleTspans = subtitleLines
   .map((line, i) => `<tspan x="80" dy="${i === 0 ? 0 : 40}">${escapeXml(line)}</tspan>`)
   .join("");
+
+// Optional project icon, top right. `icon` is a path relative to the config
+// (e.g. "../assets/icon.svg"), read at every render so the card always shows
+// the repo's current icon instead of a pasted copy of it.
+const ICON_TYPES = { ".svg": "image/svg+xml", ".png": "image/png" };
+vars.icon = "";
+if (config.icon) {
+  const iconPath = resolve(dirname(configPath), config.icon);
+  const type = ICON_TYPES[extname(iconPath).toLowerCase()];
+  if (!existsSync(iconPath) || !type) {
+    console.error(`og-card: icon must be an existing .svg or .png file; got ${iconPath}`);
+    process.exit(1);
+  }
+  const data = readFileSync(iconPath).toString("base64");
+  vars.icon = `<image x="992" y="56" width="128" height="128" href="data:${type};base64,${data}"/>`;
+}
 
 // ---- Animation ----------------------------------------------------------
 // Each value is a function of phase p in [0, 1) and equals its static value at

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2] — 2026-11-26
+
+### Added
+- **Project icon at `assets/icon.svg`**: a plug carrying a publish arrow, replacing the bare asterisk. It is the one source for the icon: `plugin.json` names it in `icon`, the README header shows it, and the og card draws it.
+- **og-card `icon` field.** `marketing/og.config.mjs` can name an `.svg` or `.png` (path relative to the config); the renderer reads it at every render and draws it top right, so the card never carries a stale pasted copy. Unset, the card is unchanged. `assets/og.png` is re-rendered with the icon and a terracotta accent to match it.
+
 ## [0.5.1] — 2026-10-29
 
 ### Added

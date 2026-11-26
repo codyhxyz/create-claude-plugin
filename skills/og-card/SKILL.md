@@ -37,6 +37,7 @@ Ask these in one batch (`AskUserQuestion` if available, otherwise a compact mess
 | 5 | **Accent color** (hex) | Default `#5B7CFA`. Brand color if the user has one. |
 | 6 | **Theme** | `light` or `dark`. Default `light`. |
 | 7 | **Footer text** | Default `github.com/<owner>/<repo>` derived from `plugin.json.repository`. |
+| 8 | **Icon** (optional) | Don't ask if the repo has `assets/icon.svg` (or `plugin.json.icon`): set `icon: "../assets/icon.svg"` and the card draws it top right, read fresh at every render. |
 
 **Seeding from `plugin.json`:**
 - `label` → default to `"Claude plugin"` if nothing else fits
